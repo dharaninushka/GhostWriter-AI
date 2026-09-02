@@ -2,7 +2,7 @@
 
 GhostWriter AI is an AI-powered email reply generator. Paste in an email, pick a tone, and get a ready-to-send reply — either through a standalone web app or directly inside Gmail via a Chrome extension.
 
-It's powered by Google's Gemini API under the hood, with a Spring Boot backend acting as the bridge between the frontend/extension and Gemini.
+It's powered by Google's Gemini API under the hood, with a Spring Boot backend acting as the bridge between the frontend/extension and Gemini..
 
 ## Features
 
